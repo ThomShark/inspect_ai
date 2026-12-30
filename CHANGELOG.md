@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.300](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.299...0.3.300) (2026-12-30)
+
+
+### Features
+
+* **google:** add Gemini Interactions API support for Gemini Developer API and Vertex AI ([#6862](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6862)) ([0d87071](https://github.com/UKGovernmentBEIS/inspect_ai/commit/0d87071c832bc22db420d25ebdb1b365dc163399))
+
+
+### Bug Fixes
+
+* **litellm-proxy:** send Gemini xhigh reasoning effort instead of clamping to high ([#7591](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7591)) ([95c1e32](https://github.com/UKGovernmentBEIS/inspect_ai/commit/95c1e32ff99a99b37536d7b4e14c1c42859d1b4f))
+* **ollama:** send reasoning_effort "none" to turn thinking off ([#7671](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7671)) ([9fb4c9e](https://github.com/UKGovernmentBEIS/inspect_ai/commit/9fb4c9e259c7981e3b54b242a73eb2bcacd569d3))
+
 ## [0.3.299](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.298...0.3.299) (2026-12-29)
 
 
